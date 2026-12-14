@@ -32,6 +32,15 @@
 
     header {
       margin-bottom: 3rem;
+      text-align: center;
+    }
+
+    .logo-anime {
+      display: block;
+      width: 100%;
+      max-width: 300px;
+      margin: 0 auto 1rem;
+      mix-blend-mode: multiply; /* le blanc de la vidéo prend la couleur du fond */
     }
 
     h1 {
@@ -111,6 +120,11 @@
   <div class="container">
 
     <header>
+      <video class="logo-anime" autoplay muted playsinline
+             poster="rabot_fond_blanc.png"
+             aria-label="Rabot d'Écorce, menuiserie traditionnelle">
+        <source src="rabot_fond_blanc.mp4" type="video/mp4">
+      </video>
       <h1>Gaëtan Rouin</h1>
       <div class="subtitle">Menuisier – agencement & mobilier sur mesure</div>
     </header>
